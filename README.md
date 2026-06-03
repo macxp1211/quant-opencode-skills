@@ -12,7 +12,7 @@ Personal skills for [OpenCode](https://opencode.ai) tailored to quantitative tra
 ### Option 1: Clone + configure (recommended)
 
 ```bash
-git clone https://github.com/YOUR_USERNAME/quant-opencode-skills.git
+git clone https://github.com/macxp1211/quant-opencode-skills.git
 ```
 
 Then add the `skills` directory to your OpenCode config (`~/.config/opencode/opencode.json`):
